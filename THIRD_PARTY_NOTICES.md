@@ -75,7 +75,7 @@
 
 ## 构建工具与运行库
 
-- [Rust](https://www.rust-lang.org/) 1.101.0 标准库及依赖的版权和原始条款见 [随工具链提供的清单](licenses/COPYRIGHT-library.html) 与 licenses 目录。
+- [Rust](https://www.rust-lang.org/) 1.101.0 标准库及依赖的版权和原始条款见 [随工具链提供的清单](licenses/COPYRIGHT-library.txt) 与 licenses 目录。
 - GNU 运行库随附 [运行库例外](licenses/COPYING.RUNTIME) 与 [GPL 原文](licenses/COPYING3)。
 - [NSIS](https://nsis.sourceforge.io/) 安装器及压缩模块见 [NSIS-COPYING](licenses/NSIS-COPYING.txt)。项目图标由 icon.ps1 绘制。
 
