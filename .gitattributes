@@ -1,3 +1,4 @@
 # License and copyright notices are legal documents, not project source code.
 # Keep them in the repository unchanged, but exclude them from GitHub's language statistics.
 licenses/** linguist-documentation=true
+licenses/** linguist-vendored=true
